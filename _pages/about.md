@@ -14,6 +14,13 @@ I am **Junteng Liu**, a first-year Ph.D. candidate at the **HKUST NLP Group**, H
 
 I am supervised by Professor Junxian He at the HKUST NLP Group; he also advised me during my undergraduate studies at Shanghai Jiao Tong University.
 
+## Personal Details
+
+- **Name**: Junteng Liu
+- **Current Position**: First-year Ph.D. candidate at the HKUST NLP Group, Hong Kong University of Science and Technology
+- **Undergraduate Education**: Shanghai Jiao Tong University (graduated in June 2024)
+- **Supervisor**: Professor Junxian He
+
 ## Research Interests
 
 - **LLM Reasoning and Reinforcement Learning**
@@ -76,5 +83,5 @@ I am supervised by Professor Junxian He at the HKUST NLP Group; he also advised 
 
 - **Email**: [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
 - **GitHub**: [Vicent0205](https://github.com/Vicent0205)
-- **Google Scholar**: [Google Scholar Profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate)
+- **Google Scholar**: [Google Scholar Profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAA&view_op=list_works&sortby=pubdate)
 - **X (Twitter)**: [@junteng88716710](https://twitter.com/junteng88716710)
