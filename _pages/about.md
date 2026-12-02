@@ -12,7 +12,7 @@ redirect_from:
 
 I am **Junteng Liu**, a first-year Ph.D. candidate at the **HKUST NLP Group**, Hong Kong University of Science and Technology. I graduated from **Shanghai Jiao Tong University** in June 2024. My research focuses on **natural language processing** and **machine learning**.
 
-I am supervised by Professor Junxian He at the HKUST NLP Group, and I was also advised by him during my undergraduate studies at Shanghai Jiao Tong University.
+I am supervised by Professor Junxian He at the HKUST NLP Group; he also advised me during my undergraduate studies at Shanghai Jiao Tong University.
 
 ## Research Interests
 
@@ -22,27 +22,15 @@ I am supervised by Professor Junxian He at the HKUST NLP Group, and I was also a
 
 ## Academic Background
 
-- **Ph.D. in Computer Science** (2024 – Present)  
-  Hong Kong University of Science and Technology
-
-- **B.Eng.** (2020 – 2024)  
-  Shanghai Jiao Tong University
-
-- **Zhiyuan Honor Scholarship**  
-  Shanghai Jiao Tong University
+- **Ph.D. in Computer Science** (2024-Present), Hong Kong University of Science and Technology
+- **B.Eng.** (2020-2024), Shanghai Jiao Tong University
+- **Zhiyuan Honor Scholarship**, Shanghai Jiao Tong University
 
 ## Research Experience
 
-- **Research Intern** (February 2025 – Present)  
-  MINIMAX
-
-- **Research Intern** (June 2024 – September 2024)  
-  Tencent WXG  
-  *Advisor: Zifei Shan*
-
-- **Research Intern** (June 2023 – December 2023)  
-  Shanghai AI Lab  
-  *Advisor: Prof. Yu Cheng*
+- **Research Intern at MINIMAX** (February 2025 - Present)
+- **Research Intern at Tencent WXG** (June 2024 - September 2024) — *Advisor: Zifei Shan*
+- **Research Intern at Shanghai AI Lab** (June 2023 - December 2023) — *Advisor: Prof. Yu Cheng*
 
 ## Publications
 
@@ -50,17 +38,17 @@ I am supervised by Professor Junxian He at the HKUST NLP Group, and I was also a
 
 - **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**  
   Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He  
-  *Arxiv (2025)*
+  *Arxiv (2025)* — Code repository available
 
 - **On the Perception Bottleneck of VLMs for Chart Understanding**  
   Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He  
-  *Arxiv (2025)*
+  *Arxiv (2025)* — Code repository: Vision4Chart
 
 ### 2024
 
 - **On the Universal Truthfulness Hyperplane Inside LLMs**  
   Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He  
-  *EMNLP 2024*
+  *EMNLP 2024* — Code repository: Universal_Truthfulness_Hyperplane
 
 - **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**  
   Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He  
