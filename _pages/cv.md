@@ -14,7 +14,7 @@ redirect_from:
   - Ph.D. supervisor: Professor Junxian He.
 - **B.Eng.**, Shanghai Jiao Tong University, 2020-2024. Graduated in June 2024.
 - **Zhiyuan Honor Scholarship**, Shanghai Jiao Tong University.
-- Professor Junxian He previously advised Junteng Liu during undergraduate studies at SJTU.
+- Professor Junxian He also advised me during my undergraduate studies at SJTU.
 
 ## Research Experience
 
