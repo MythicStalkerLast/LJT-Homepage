@@ -1,21 +1,24 @@
-name: Check published Pages site
+name: Configure Pages source
 
 on:
   workflow_dispatch:
 
 permissions:
   contents: read
+  pages: write
 
 jobs:
-  check:
+  configure:
     runs-on: ubuntu-latest
     steps:
-      - name: Check site response
+      - name: Inspect and configure Pages
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          sleep 20
-          echo '--- headers ---'
-          curl -I -L --max-time 30 https://mythicstalkerlast.github.io/LJT-Homepage/ || true
-          echo '--- home matches ---'
-          curl -L --max-time 30 https://mythicstalkerlast.github.io/LJT-Homepage/ | grep -Eo 'Junteng Liu|SynLogic|On the Universal Truthfulness Hyperplane Inside LLMs|jliugi@connect.ust.hk' | sort | uniq -c || true
-          echo '--- publications matches ---'
-          curl -L --max-time 30 https://mythicstalkerlast.github.io/LJT-Homepage/publications/ | grep -Eo 'SynLogic|Vision4Chart|Universal_Truthfulness_Hyperplane|C-Eval|Composing Parameter-Efficient Modules' | sort | uniq -c || true
+          set -x
+          curl -sS -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/pages" || true
+          echo
+          curl -sS -X PUT -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/pages" -d '{"build_type":"workflow"}' || true
+          echo
+          curl -sS -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/pages" || true
+          echo
