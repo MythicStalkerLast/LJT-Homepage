@@ -39,7 +39,7 @@ redirect_from:
 5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models**. NeurIPS 2023. Co-author.
 6. **Composing Parameter-Efficient Modules with Arithmetic Operations**. NeurIPS 2023. Co-author.
 
-Full author lists and publication details are available on the [Publications page](/publications/).
+Full author lists and publication details are available on the [Publications page]({{ '/publications/' | relative_url }}).
 
 ## Contact
 
